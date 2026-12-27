@@ -3,6 +3,7 @@
     "rules": [
         {
             "domain": [
+                "dotsocr.xiaohongshu.com",
                 "y.qq.com",
                 "china-img.soulapp.cn",
                 "img.soulapp.cn"
@@ -14,6 +15,7 @@
                 "szbdyd.com",
                 "zijieapi.com",
                 "ecombdapi.com",
+                "rednotecdn.com",
                 "lf127.net",
                 "hls3-akm.douyucdn.cn",
                 "hlsa-akm.douyucdn.cn",
